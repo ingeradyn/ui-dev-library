@@ -75,7 +75,7 @@ export default function Home() {
       <section className="mx-auto w-full max-w-7xl px-6 py-14 sm:px-10 sm:py-20">
         <div className="mb-10 max-w-2xl space-y-3 sm:mb-12">
           <p className="text-sm font-medium text-primary">Studio UI library</p>
-          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
+          <h1 className="text-3xl font-semibold tracking-tight text-primary sm:text-4xl">
             A thoughtful foundation for better interfaces.
           </h1>
           <p className="text-base leading-7 text-muted-foreground">
